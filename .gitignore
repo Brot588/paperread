@@ -1,0 +1,19 @@
+node_modules/
+dist/
+src-tauri/target/
+src-tauri/gen/
+
+# 由 scripts/sync-assets.mjs 从 pdfjs-dist 生成
+public/cmaps/
+public/standard_fonts/
+
+# 运行期生成
+paperread-data/
+*.reg
+*.log
+
+# 编辑器 / 系统
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

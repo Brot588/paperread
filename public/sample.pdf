@@ -1,0 +1,158 @@
+%PDF-1.7
+%‚„œ”
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Count 6 /Kids [6 0 R 8 0 R 10 0 R 12 0 R 14 0 R 16 0 R] >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding >>
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Courier /Encoding /WinAnsiEncoding >>
+endobj
+6 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 7 0 R >>
+endobj
+7 0 obj
+<< /Length 643 >>
+stream
+BT /F2 22 Tf 1 0 0 1 64 751.0 Tm (The Quiet Art of Reading) Tj ET
+BT /F1 11 Tf 1 0 0 1 64 691.0 Tm (A short guide to reading slowly, searching quickly, and keeping) Tj ET
+BT /F1 11 Tf 1 0 0 1 64 669.0 Tm (the useful parts of a document close at hand.) Tj ET
+BT /F2 14 Tf 1 0 0 1 64 617.0 Tm (Contents) Tj ET
+BT /F1 11 Tf 1 0 0 1 64 581.0 Tm (1. Compound Interest and Long Horizons) Tj ET
+BT /F1 11 Tf 1 0 0 1 64 557.0 Tm (2. Structure Before Summary) Tj ET
+BT /F1 11 Tf 1 0 0 1 64 533.0 Tm (3. Terms Worth Keeping) Tj ET
+BT /F1 11 Tf 1 0 0 1 64 509.0 Tm (4. Notes on Attention) Tj ET
+BT /F1 11 Tf 1 0 0 1 64 485.0 Tm (5. Closing Remarks) Tj ET
+endstream
+endobj
+8 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 9 0 R >>
+endobj
+9 0 obj
+<< /Length 1537 >>
+stream
+BT /F2 22 Tf 1 0 0 1 64 751.0 Tm (1. Compound Interest) Tj ET
+BT /F1 11 Tf 1 0 0 1 64 709.0 Tm (Compound interest is defined as interest calculated on both the) Tj ET
+BT /F1 11 Tf 1 0 0 1 64 687.0 Tm (initial principal and the accumulated interest of previous periods.) Tj ET
+BT /F1 11 Tf 1 0 0 1 64 665.0 Tm (Simple interest, by contrast, is charged only on the principal.) Tj ET
+BT /F1 11 Tf 1 0 0 1 64 631.0 Tm (The future value of a compound investment is given by) Tj ET
+BT /F3 12 Tf 1 0 0 1 64 609.0 Tm (FV = PV x \(1 + r\)^n) Tj ET
+BT /F1 11 Tf 1 0 0 1 64 579.0 Tm (where PV is the present value, r is the interest rate per period,) Tj ET
+BT /F1 11 Tf 1 0 0 1 64 557.0 Tm (and n is the number of periods. Because the exponent grows with) Tj ET
+BT /F1 11 Tf 1 0 0 1 64 535.0 Tm (time, the difference between simple and compound interest widens) Tj ET
+BT /F1 11 Tf 1 0 0 1 64 513.0 Tm (geometrically rather than linearly.) Tj ET
+BT /F1 11 Tf 1 0 0 1 64 479.0 Tm (Present value is the current worth of a future sum of money,) Tj ET
+BT /F1 11 Tf 1 0 0 1 64 457.0 Tm (given a specified rate of return. The discount rate represents the) Tj ET
+BT /F1 11 Tf 1 0 0 1 64 435.0 Tm (rate used to convert future cash flows into present value.) Tj ET
+BT /F1 11 Tf 1 0 0 1 64 401.0 Tm (An annuity refers to a series of equal payments made at regular) Tj ET
+BT /F1 11 Tf 1 0 0 1 64 379.0 Tm (intervals. The effective annual rate is defined as the rate that) Tj ET
+BT /F1 11 Tf 1 0 0 1 64 357.0 Tm (accounts for compounding within the year.) Tj ET
+endstream
+endobj
+10 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 11 0 R >>
+endobj
+11 0 obj
+<< /Length 1579 >>
+stream
+BT /F2 22 Tf 1 0 0 1 64 751.0 Tm (2. Structure Before Summary) Tj ET
+BT /F1 11 Tf 1 0 0 1 64 709.0 Tm (Most documents announce their own shape. Headings, numbering,) Tj ET
+BT /F1 11 Tf 1 0 0 1 64 687.0 Tm (and font size are signals that a reader can exploit before) Tj ET
+BT /F1 11 Tf 1 0 0 1 64 665.0 Tm (reading a single paragraph.) Tj ET
+BT /F2 14 Tf 1 0 0 1 64 629.0 Tm (2.1 Headings as a Skeleton) Tj ET
+BT /F1 11 Tf 1 0 0 1 64 593.0 Tm (A heading is a compression of the section beneath it. When the) Tj ET
+BT /F1 11 Tf 1 0 0 1 64 571.0 Tm (typography is consistent, a list of headings is already a) Tj ET
+BT /F1 11 Tf 1 0 0 1 64 549.0 Tm (summary at the coarsest granularity.) Tj ET
+BT /F2 14 Tf 1 0 0 1 64 513.0 Tm (2.2 Sentences That Define) Tj ET
+BT /F1 11 Tf 1 0 0 1 64 477.0 Tm (Definitions tend to be marked. Phrases such as is defined as,) Tj ET
+BT /F1 11 Tf 1 0 0 1 64 455.0 Tm (refers to, and means signal a concept being introduced.) Tj ET
+BT /F1 11 Tf 1 0 0 1 64 433.0 Tm (Extracting those sentences yields a glossary that was never) Tj ET
+BT /F1 11 Tf 1 0 0 1 64 411.0 Tm (written as one.) Tj ET
+BT /F2 14 Tf 1 0 0 1 64 375.0 Tm (2.3 The Limits of Extraction) Tj ET
+BT /F1 11 Tf 1 0 0 1 64 339.0 Tm (Extractive methods can point at the right sentence. They cannot) Tj ET
+BT /F1 11 Tf 1 0 0 1 64 317.0 Tm (rephrase it. A sentence that begins with the word this depends) Tj ET
+BT /F1 11 Tf 1 0 0 1 64 295.0 Tm (on the sentence before it, and a clipped list of such lines) Tj ET
+BT /F1 11 Tf 1 0 0 1 64 273.0 Tm (reads as fragments rather than explanation.) Tj ET
+endstream
+endobj
+12 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 13 0 R >>
+endobj
+13 0 obj
+<< /Length 1009 >>
+stream
+BT /F2 22 Tf 1 0 0 1 64 751.0 Tm (3. Terms Worth Keeping) Tj ET
+BT /F1 11 Tf 1 0 0 1 64 709.0 Tm (A glossary is a working surface rather than a reference. The) Tj ET
+BT /F1 11 Tf 1 0 0 1 64 687.0 Tm (terms worth keeping are the ones that recur across sections and) Tj ET
+BT /F1 11 Tf 1 0 0 1 64 665.0 Tm (carry weight in the argument.) Tj ET
+BT /F1 11 Tf 1 0 0 1 64 633.0 Tm (Term frequency alone is a poor guide. A word repeated in every) Tj ET
+BT /F1 11 Tf 1 0 0 1 64 611.0 Tm (paragraph is often structural noise. Weighting by how unevenly a) Tj ET
+BT /F1 11 Tf 1 0 0 1 64 589.0 Tm (term is distributed across sections separates the local signal) Tj ET
+BT /F1 11 Tf 1 0 0 1 64 567.0 Tm (from the global background.) Tj ET
+BT /F1 11 Tf 1 0 0 1 64 535.0 Tm (Annotations are notes attached to a location rather than to a) Tj ET
+BT /F1 11 Tf 1 0 0 1 64 513.0 Tm (document. They age better than summaries because they stay) Tj ET
+BT /F1 11 Tf 1 0 0 1 64 491.0 Tm (anchored to the text that provoked them.) Tj ET
+endstream
+endobj
+14 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 15 0 R >>
+endobj
+15 0 obj
+<< /Length 841 >>
+stream
+BT /F2 22 Tf 1 0 0 1 64 751.0 Tm (4. Notes on Attention) Tj ET
+BT /F1 11 Tf 1 0 0 1 64 709.0 Tm (Reading tools fail when they compete with the page. A reader) Tj ET
+BT /F1 11 Tf 1 0 0 1 64 687.0 Tm (should feel that the document is in front and the software is) Tj ET
+BT /F1 11 Tf 1 0 0 1 64 665.0 Tm (behind it, holding the edges.) Tj ET
+BT /F1 11 Tf 1 0 0 1 64 633.0 Tm (Contrast matters more than color. Warm paper reduces the glare) Tj ET
+BT /F1 11 Tf 1 0 0 1 64 611.0 Tm (of a white screen without turning the page into a costume.) Tj ET
+BT /F1 11 Tf 1 0 0 1 64 579.0 Tm (Search is an interruption. The result list should be scannable) Tj ET
+BT /F1 11 Tf 1 0 0 1 64 557.0 Tm (in a glance, and jumping to a hit should cost one click and) Tj ET
+BT /F1 11 Tf 1 0 0 1 64 535.0 Tm (return the reader to the same place on the way back.) Tj ET
+endstream
+endobj
+16 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 17 0 R >>
+endobj
+17 0 obj
+<< /Length 432 >>
+stream
+BT /F2 22 Tf 1 0 0 1 64 751.0 Tm (5. Closing Remarks) Tj ET
+BT /F1 11 Tf 1 0 0 1 64 709.0 Tm (The tools that survive are the ones that disappear. A reader) Tj ET
+BT /F1 11 Tf 1 0 0 1 64 687.0 Tm (that remembers your page, finds a phrase, and keeps a short list) Tj ET
+BT /F1 11 Tf 1 0 0 1 64 665.0 Tm (of what mattered is enough.) Tj ET
+BT /F1 11 Tf 1 0 0 1 64 633.0 Tm (Everything else is optional, and should stay optional.) Tj ET
+endstream
+endobj
+xref
+0 18
+0000000000 65535 f 
+0000000015 00000 n 
+0000000064 00000 n 
+0000000155 00000 n 
+0000000252 00000 n 
+0000000354 00000 n 
+0000000449 00000 n 
+0000000595 00000 n 
+0000001289 00000 n 
+0000001435 00000 n 
+0000003024 00000 n 
+0000003172 00000 n 
+0000004804 00000 n 
+0000004952 00000 n 
+0000006014 00000 n 
+0000006162 00000 n 
+0000007055 00000 n 
+0000007203 00000 n 
+trailer
+<< /Size 18 /Root 1 0 R /Info << /Title (The Quiet Art of Reading) /Producer (PaperRead sample) >> >>
+startxref
+7687
+%%EOF
