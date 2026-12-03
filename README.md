@@ -37,7 +37,7 @@
 
 ## 安装
 
-从 [Releases](../../releases) 下载：
+从 [Releases](https://github.com/Brot588/paperread/releases) 下载：
 
 | 方式 | 适用 | 说明 |
 |---|---|---|
